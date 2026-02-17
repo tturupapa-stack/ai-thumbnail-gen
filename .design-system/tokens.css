@@ -1,0 +1,157 @@
+/* ThumbAI Design Tokens - Vibrant & Creative */
+
+:root {
+  /* Brand Colors - Vibrant Gradients */
+  --brand-primary: 236 72 153; /* pink-500 */
+  --brand-primary-hover: 219 39 119; /* pink-600 */
+  --brand-secondary: 168 85 247; /* purple-500 */
+  --brand-accent: 251 146 60; /* orange-400 */
+  --brand-gradient-1: linear-gradient(135deg, rgb(236 72 153) 0%, rgb(168 85 247) 100%);
+  --brand-gradient-2: linear-gradient(135deg, rgb(59 130 246) 0%, rgb(147 51 234) 100%);
+  --brand-gradient-3: linear-gradient(135deg, rgb(251 146 60) 0%, rgb(239 68 68) 100%);
+
+  /* Semantic Colors */
+  --color-success: 34 197 94; /* green-500 */
+  --color-warning: 251 146 60; /* orange-400 */
+  --color-error: 239 68 68; /* red-500 */
+  --color-info: 59 130 246; /* blue-500 */
+
+  /* Neutral Palette - Light Mode */
+  --bg-primary: 255 255 255;
+  --bg-secondary: 250 250 250; /* near-white */
+  --bg-tertiary: 245 245 245; /* light gray */
+  --bg-accent: 255 241 242; /* pink-50 */
+  --text-primary: 24 24 27; /* zinc-900 */
+  --text-secondary: 82 82 91; /* zinc-600 */
+  --text-muted: 161 161 170; /* zinc-400 */
+  --border: 228 228 231; /* zinc-200 */
+  --border-hover: 212 212 216; /* zinc-300 */
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  --font-display: 'Inter', -apple-system, sans-serif;
+  --font-mono: 'SF Mono', 'Consolas', 'Monaco', monospace;
+  
+  --text-xs: 0.75rem; /* 12px */
+  --text-sm: 0.875rem; /* 14px */
+  --text-base: 1rem; /* 16px */
+  --text-lg: 1.125rem; /* 18px */
+  --text-xl: 1.25rem; /* 20px */
+  --text-2xl: 1.5rem; /* 24px */
+  --text-3xl: 2rem; /* 32px */
+  --text-4xl: 2.5rem; /* 40px */
+  --text-5xl: 3rem; /* 48px */
+
+  /* Spacing */
+  --space-1: 0.25rem; /* 4px */
+  --space-2: 0.5rem; /* 8px */
+  --space-3: 0.75rem; /* 12px */
+  --space-4: 1rem; /* 16px */
+  --space-5: 1.25rem; /* 20px */
+  --space-6: 1.5rem; /* 24px */
+  --space-8: 2rem; /* 32px */
+  --space-10: 2.5rem; /* 40px */
+  --space-12: 3rem; /* 48px */
+  --space-16: 4rem; /* 64px */
+  --space-20: 5rem; /* 80px */
+
+  /* Border Radius */
+  --radius-sm: 0.5rem; /* 8px */
+  --radius-md: 0.75rem; /* 12px */
+  --radius-lg: 1rem; /* 16px */
+  --radius-xl: 1.5rem; /* 24px */
+  --radius-2xl: 2rem; /* 32px */
+  --radius-full: 9999px;
+
+  /* Shadows - More dramatic for visual app */
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+  --shadow-md: 0 4px 12px -2px rgb(0 0 0 / 0.15);
+  --shadow-lg: 0 10px 20px -3px rgb(0 0 0 / 0.2);
+  --shadow-xl: 0 20px 40px -5px rgb(0 0 0 / 0.25);
+  --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.3);
+  --shadow-colored: 0 8px 30px -8px rgb(236 72 153 / 0.4);
+
+  /* Animation */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: 500ms cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Dark Mode */
+.dark {
+  --bg-primary: 24 24 27; /* zinc-900 */
+  --bg-secondary: 39 39 42; /* zinc-800 */
+  --bg-tertiary: 63 63 70; /* zinc-700 */
+  --bg-accent: 63 20 40; /* dark pink tint */
+  --text-primary: 250 250 250; /* zinc-50 */
+  --text-secondary: 212 212 216; /* zinc-300 */
+  --text-muted: 113 113 122; /* zinc-500 */
+  --border: 63 63 70; /* zinc-700 */
+  --border-hover: 82 82 91; /* zinc-600 */
+
+  /* Adjusted shadows for dark mode */
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.5);
+  --shadow-md: 0 4px 12px -2px rgb(0 0 0 / 0.6);
+  --shadow-lg: 0 10px 20px -3px rgb(0 0 0 / 0.7);
+  --shadow-xl: 0 20px 40px -5px rgb(0 0 0 / 0.8);
+  --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.9);
+  --shadow-colored: 0 8px 30px -8px rgb(236 72 153 / 0.6);
+}
+
+/* Gradient Utilities */
+.bg-gradient-primary {
+  background: var(--brand-gradient-1);
+}
+
+.bg-gradient-secondary {
+  background: var(--brand-gradient-2);
+}
+
+.bg-gradient-accent {
+  background: var(--brand-gradient-3);
+}
+
+.text-gradient {
+  background: var(--brand-gradient-1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glass Morphism */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.dark .glass {
+  background: rgba(24, 24, 27, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Utility classes */
+.bg-brand-primary {
+  background-color: rgb(var(--brand-primary));
+}
+
+.text-brand-primary {
+  color: rgb(var(--brand-primary));
+}
+
+.border-brand-primary {
+  border-color: rgb(var(--brand-primary));
+}
+
+/* Animated gradient background */
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-shift 4s ease infinite;
+}
